@@ -8,8 +8,8 @@ import { MinIoService } from './min-io.service';
     ConfigModule,
     MinioModule.registerAsync({
       useFactory: (config: ConfigService) => ({
-        accessKey: config.getOrThrow('MINIO_ACCESSKEY'),
-        secretKey: config.getOrThrow('MINIO_SECRETKEY'),
+        accessKey: config.getOrThrow('MINIO_ACCESS_KEY'),
+        secretKey: config.getOrThrow('MINIO_SECRET_KEY'),
         port: parseInt(config.getOrThrow('MINIO_PORT')),
         endPoint: config.getOrThrow('MINIO_ENDPOINT'),
         useSSL: false,
