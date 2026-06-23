@@ -2,7 +2,7 @@
 
 An intelligent document AI assistant that revolutionizes how you interact with your documents through natural language processing and artificial intelligence.
 
-## 🚀 Features
+## Features
 
 -   **Intelligent Document Analysis**: Upload and analyze various document formats (PDF, DOCX, TXT, etc.)
 -   **Natural Language Queries**: Ask questions about your documents in plain English
@@ -12,14 +12,14 @@ An intelligent document AI assistant that revolutionizes how you interact with y
 -   **Semantic Search**: Find relevant information across your document collection
 -   **Export Capabilities**: Export insights and answers in various formats
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 -   **Frontend**: Modern web technologies for responsive user interface.
 -   **Backend**: Robust server architecture for document processing.
 -   **Document Processing**: OCR and text extraction capabilities.
 -   **Database**: Efficient storage for document metadata and insights.
 
-## ⚡ Quick Start
+## Quick Start
 
 ### Installation
 
@@ -73,14 +73,14 @@ make up
 -   Use ESLint configuration for JavaScript/TypeScript
 -   Write meaningful commit messages
 
-## 📊 Performance
+## Performance
 
 -   Supports documents up to 3MB
 -   Average query response time: <10 seconds
 -   Concurrent user support: 100+ users
 -   70% uptime SLA
 
-## 🛣️ Roadmap
+## Roadmap
 
 -   [ ] Mobile application support
 -   [ ] Real-time collaboration features
@@ -89,16 +89,10 @@ make up
 -   [ ] Multi-language support
 -   [ ] Voice interaction capabilities
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 -   OpenAI, DeepSeek for their models
 -   The open-source community for invaluable tools and libraries
-
----
-
-<p align="center">
-  <i>Made with ❤️ by Ismail Assil</i>
-</p>
 
 <p align="center">
   <i>⭐ Star this repository if you find it helpful!</i>
